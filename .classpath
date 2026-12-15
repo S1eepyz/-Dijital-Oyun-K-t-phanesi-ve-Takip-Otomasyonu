@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+    <classpathentry kind="src" path="Java_Proje/src"/>
+    <classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+    <classpathentry kind="lib" path="Java_Proje/lib/mysql-connector-j-26.10.0.jar"/>
+    <classpathentry kind="output" path="Java_Proje/bin"/>
+</classpath>

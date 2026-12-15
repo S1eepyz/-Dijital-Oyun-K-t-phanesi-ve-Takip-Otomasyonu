@@ -1,0 +1,21 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Oyun Kütüphanesi (GUI)",
+            "request": "launch",
+            "mainClass": "gui.SwingUygulamasi",
+            "cwd": "${workspaceFolder}",
+            "encoding": "UTF-8"
+        },
+        {
+            "type": "java",
+            "name": "Konsol Uygulaması (lab)",
+            "request": "launch",
+            "mainClass": "lab.lab",
+            "cwd": "${workspaceFolder}",
+            "encoding": "UTF-8"
+        }
+    ]
+}

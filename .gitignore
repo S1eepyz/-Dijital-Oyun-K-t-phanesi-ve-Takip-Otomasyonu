@@ -1,0 +1,14 @@
+# Derleme ciktilari
+bin/
+**/bin/
+*.class
+
+# Kisisel API anahtari ve loglar
+rawg.properties
+**/rawg.properties
+islem_loglari.txt
+**/islem_loglari.txt
+
+# Sistem dosyalari
+.DS_Store
+Thumbs.db
